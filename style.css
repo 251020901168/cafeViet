@@ -1,0 +1,97 @@
+/* ===========================
+   Quán Cà Phê Việt - style.css
+   =========================== */
+
+/* Reset cơ bản */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Body: font chữ và cỡ chữ */
+body {
+  font-family: 'Segoe UI', Verdana, Arial, sans-serif;
+  font-size: 16px;
+  color: #2B1B10;
+}
+
+/* Header: màu nền */
+header {
+  background-color: #3B2417;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+header p {
+  color: #E8D9C5;
+  font-size: 15px;
+}
+
+/* h1: căn giữa, font chữ, màu chữ */
+h1 {
+  text-align: center;
+  font-family: Georgia, 'Times New Roman', serif;
+  color: #3B2417;
+}
+
+/* Ghi đè màu h1 riêng trong header để đảm bảo tương phản trên nền tối */
+header h1 {
+  color: #FAF3E9;
+  margin-bottom: 8px;
+}
+
+/* Nav: màu nền */
+nav {
+  background-color: #C89B3C;
+  padding: 12px 0;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+}
+
+/* li: display và width */
+nav li {
+  display: inline-block;
+  width: 140px;
+  text-align: center;
+}
+
+nav a {
+  display: block;
+  color: #3B2417;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 0;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Main: màu nền và cỡ chữ */
+main {
+  background-color: #FAF3E9;
+  font-size: 17px;
+  padding: 30px 40px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* p: line-height */
+p {
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+/* Footer: màu nền */
+footer {
+  background-color: #3B2417;
+  color: #FAF3E9;
+  text-align: center;
+  padding: 16px;
+  font-size: 14px;
+}
